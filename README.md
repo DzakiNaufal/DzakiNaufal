@@ -1,72 +1,17 @@
-<!-- Profil GitHub - Dzaki Naufal Putra -->
+<a href="https://dzakinaufal.github.io/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/dzakk-gelap.svg">
+    <img src="assets/dzakk-terang.svg" width="100%" alt="Dzakk, next to a drawing of an app in three layers: database, API and interface">
+  </picture>
+</a>
 
-<p align="center">
-  <img src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExbXJtMHlmN3plNXhvbG92Z2kzOWd6ZXNrODk4Mmt1aGc0cjU0YXozYSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/6KirhLJyR7oMcwgJQk/giphy.gif" width="400" alt="coding gif">
+I'm **Dzaki Naufal Putra**, a software engineering student at Politeknik Negeri Padang, Indonesia. I build web apps and tinker with AI, from fine-tuning to local models. I also like mobile, and I'm just getting started with IoT.
+
+See my work at **[dzakinaufal.github.io](https://dzakinaufal.github.io/)**, or say hi on [LinkedIn](https://www.linkedin.com/in/dzakinaufal14), [Instagram](https://www.instagram.com/dzaakk1) or by [email](mailto:dzakinaufal976@gmail.com).
+
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/alat-gelap.svg">
+  <img src="assets/alat-terang.svg" width="496" alt="Python, TypeScript, JavaScript, React, Next.js, Tailwind CSS, PHP, Laravel, FastAPI, Flask, MySQL, SQLite, Java, C, Arduino, Ollama, Figma and Git">
+</picture>
 </p>
-
-
-<h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=32&pause=1000&color=1E90FF&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Dzaki+Naufal+Putra;Welcome+to+my+GitHub+Profile!;Coding+is+my+passion+🚀" alt="Typing SVG" />
-</h1>
-
-<h3 align="center">💻 Information Technology student | Padang State Polytechnic | Coding Enthusiast</h3>
-
----
-
-### 👨‍💻 About Me
-
-I'm an **Information Technology** student who enjoys learning new things in the world of **technology and programming**.
-I enjoy building applications, understanding programming logic concepts, and continually honing my software development skills.
-
----
-
-### 🧠 Tech Stack:
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,php,c,laravel,python,java,mysql,figma,react,bootstrap,tailwind,&perline=6&theme=dark" />
-</p>
-
-
-
-
-
----
-
-### 📊 GitHub Statistics
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=DzakiNaufal&show_icons=true&theme=tokyonight&count_private=true" height="165">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=DzakiNaufal&theme=tokyonight" height="165">
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DzakiNaufal&layout=compact&theme=tokyonight" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=DzakiNaufal&theme=tokyo-night" />
-</p>
-
-
-
-###
-
----
-
-### 🌐 Connect with Me 
-<p align="center"> 
-  <a href="https://www.linkedin.com/in/dzakinaufal14" target="_blank" title="LinkedIn"> 
-    <img src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/> </a> 
-  <a href="https://www.instagram.com/dzaakk1" target="_blank" title="Instagram"> 
-    <img src="https://img.shields.io/badge/-Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/> </a> 
-</p>
-
-
----
-
-### 🐍 Contribution Activities
-<p align="center">
-  <img src="https://github.com/DzakiNaufal/DzakiNaufal/blob/output/github-contribution-grid-snake.svg" alt="snake animation" />
-</p>
-
----
-
-### ⭐ *“Keep learning, keep building, keep improving.”* 🚀
