@@ -7,7 +7,7 @@
 
 I'm **Dzaki Naufal Putra**, a software engineering student at Politeknik Negeri Padang, Indonesia. I build web apps and tinker with AI, from fine-tuning to local models. I also like mobile, and I'm just getting started with IoT.
 
-See my work at **[dzakinaufal.github.io](https://dzakinaufal.github.io/)**, or say hi on [LinkedIn](https://www.linkedin.com/in/dzakinaufal14), [Instagram](https://www.instagram.com/dzaakk1) or by [email](mailto:dzakinaufal976@gmail.com).
+See my work at **[dzakinaufal.github.io](https://dzakinaufal.github.io/)**, or say hi on [LinkedIn](https://www.linkedin.com/in/dzakinaufal14), [email](mailto:dzakinaufal976@gmail.com).
 
 <p>
 <picture>
